@@ -48,7 +48,7 @@ st.markdown("""
 
         .stTextArea textarea {
             background: rgba(255,255,255,0.06) !important;
-            color: white !important;
+            color: black !important;
             border: 1px solid rgba(167,139,250,0.3) !important;
             border-radius: 10px !important;
             font-size: 0.88rem !important;
@@ -145,7 +145,7 @@ st.markdown("""
 st.markdown("""
     <div class="top-bar">
         <p class="app-title">AI Image Generator</p>
-        <span class="badge">Powered by Pollinations AI</span>
+        <span class="badge">Just Imagine it</span>
     </div>
 """, unsafe_allow_html=True)
 
