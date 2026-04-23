@@ -11,8 +11,8 @@ A beautiful, viewport-fitted AI image generator built with Streamlit and Pollina
 - Dark purple glassmorphism UI
 
  Live Demo
- 
-[View App](https://yourapp.streamlit.app)
+
+View Life App here (https://oimagegen.streamlit.app/)
 
 Tech Stack
 - Python
