@@ -12,7 +12,7 @@ A beautiful, viewport-fitted AI image generator built with Streamlit and Pollina
 
  Live Demo
 
-View Life App here (https://oimagegen.streamlit.app/)
+View Live App here (https://oimagegen.streamlit.app/)
 
 Tech Stack
 - Python
