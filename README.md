@@ -48,4 +48,3 @@ Open `http://localhost:8501` in your browser.
 3. Click **Generate Image**
 4. Download your image with one click
 
- Project Structure
